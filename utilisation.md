@@ -1,11 +1,14 @@
 vous trouverez ici un jour une notice d'utilisation...
 
+# -Le menu de base-
+
+# -Le menu gestion-
+
 # -Les trois interfaces principales-
 
-  # Collecte
+  # Collectes
 
   # Sorties Hors boutique
 
   # ventes
 
-# -Le menu gestion-
