@@ -1,9 +1,14 @@
 Plusieurs concepts aujourd’hui un peut obscurs méritent surement d’être mis au jour:
 
-# -fichiers et dossiers-
+## Conventions de style
+   -indentation de deux espaces
+   -commentaires et noms de variables en francais 
+   
 
-# -gestion des acces utilisateurs-
+## fichiers et dossiers
 
-# -usage des requettes MySql-
+## gestion des acces utilisateurs
 
-# -problemes et idées pour le futur-
+## usage des requettes MySql
+
+## problemes et idées pour le futur
