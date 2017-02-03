@@ -6,9 +6,9 @@ vous trouverez ici un jour une notice d'utilisation...
 
 # Les trois interfaces principales
 
-  # Collectes
+## Collectes
 
-  # Sorties Hors boutique
+## Sorties Hors boutique
 
-  # ventes
+## Ventes
 
