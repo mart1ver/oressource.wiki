@@ -1,19 +1,34 @@
-Plusieurs concepts aujourd’hui un peut obscurs méritent surement d’être mis au jour:
+Plusieurs concepts aujourd’hui un peut obscurs méritent sûrement d’être mis au jour:
 
-## Conventions 
+## Conventions
+### JavaScript - ES6
+http://exploringjs.com/es6/index.html#toc_ch_modules
+
+#### Déclarations de variables
+
+Préférer `let` et `const` à toute utilisation de `var`.
+
+#### Classes/Objets
+
+Utiliser avec parcimonie les `class`, limiter au MAXIMUM l'héritage.
+
+## PHP5 -> PHP7
+
 ### Conventions de style
    - indentation de deux espaces
-   - commentaires et noms de variables en francais 
+   - commentaires et noms de variables en français 
 
 ### Conventions du code
-    - chemins d'acces aux fichiers RELATIFS dans touts les languages si possible
+   - Chemins d’accès aux fichiers RELATIFS dans touts les langages si possible
    
 
-## fichiers et dossiers
+## Fichiers et dossiers
 
-## gestion des acces utilisateurs
+## Gestion des accès utilisateurs
 
-## usage des requettes MySql
+A revoir.
 
-## problemes et idées pour le futur
+## Usage des requêtes MySql
+
+## Problemes et idées pour le futur
 
