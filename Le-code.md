@@ -5,9 +5,12 @@ Plusieurs concepts aujourd’hui un peut obscurs méritent sûrement d’être m
 http://exploringjs.com/es6/index.html#toc_ch_modules
 
 #### Déclarations de variables
-Ref: ...
+Ref: http://exploringjs.com/es6/ch_variables.html#const-vs-let-vs-var
 
-Préférer `let` et `const` à toute utilisation de `var`.
+TODO: mêttre des exemples...
+`const`: Quand on ne change pas la __valeur__ de la variable 
+`let`: Quand on désire changer ce que pointe la variable.
+`var`: Jamais utiliser `const` ou `let`.
 
 #### Classes/Objets
 Ref: ...
