@@ -4,6 +4,10 @@ Plusieurs concepts aujourd’hui un peut obscurs méritent sûrement d’être m
 ### JavaScript - ES6
 http://exploringjs.com/es6/index.html#toc_ch_modules
 
+#### Utilisation de JQuery?
+
+A éviter dans les nouvelles sources si possible si non avec parcimonie.
+
 #### Déclarations de variables
 Ref: http://exploringjs.com/es6/ch_variables.html#const-vs-let-vs-var
 
