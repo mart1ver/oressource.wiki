@@ -1,10 +1,10 @@
 vous trouverez ici un jour une notice d'utilisation...
 
-# -Le menu de base-
+# Le menu de base
 
-# -Le menu gestion-
+# Le menu gestion
 
-# -Les trois interfaces principales-
+# Les trois interfaces principales
 
   # Collectes
 
