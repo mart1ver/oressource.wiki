@@ -42,7 +42,29 @@ __Toujours__ mettre les accolades!
 
 #### if/else while/for/foreach
 
-__Toujours__ mettre les accolades! OUI TOUJOURS.
+- Utiliser des ternaires si on souhaite renvoyer une valeur. (if-expr)
+- __Toujours__ mettre les accolades! OUI TOUJOURS.
+- Ne pas faire d'assignations dans les conditions.
+```javascript
+// Bien
+
+if (condition) {
+  /* code */ 
+} else { 
+  /* code */ 
+}
+
+// Cas ou on à une seule instruction/expression dans le if:
+// Possible si cela reste lisible.
+if (condition) { /* code */ } else { /* code */ }
+
+// Pas bien!
+if (condition) 
+  /* code */ 
+else 
+  /* code */
+```
+
 
 #### Conventions du code
    - Chemins d’accès aux fichiers RELATIFS dans touts les langages si possible
