@@ -12,8 +12,8 @@ A éviter dans les nouvelles sources si possible si non avec parcimonie.
 Ref: http://exploringjs.com/es6/ch_variables.html#const-vs-let-vs-var
 
 TODO: mêttre des exemples...
-- `const`: Quand on ne change pas la __valeur__ de la variable 
-- `let`: Quand on désire changer ce que pointe la variable.
+- [`const`](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Instructions/const): Quand on ne change pas la __valeur__ de la variable 
+- [`let`](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Instructions/let#Zone_morte_temporaire_(temporal_dead_zone_TDZ)_et_les_erreurs_li%C3%A9es_%C3%A0_let): Quand on désire changer ce que pointe la variable.
 - `var`: Jamais utiliser `const` ou `let`.
 
 #### Classes/Objets
