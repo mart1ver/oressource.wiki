@@ -16,6 +16,11 @@ il s’agit ici de mettre en place une 'politique de traitement' de ces entrées
 ## Types d'objets collectés et évacués:
 -si une relation à un type d'objet collecté ou évacué n'est plus valable, créer ce type ?(nom bidon et proposer à l'admin. de renommer ce type d'objet dans la foulée?) 
 
+## Moyens de paiement:
+ça serai vraiment dommage, mais tentons de prendre en compte toute les cas de figure envisageables
+ 
+-si une relation à un type d'objet collecté ou évacué n'est plus valable,créer ce type ?(nom bidon et proposer à l'admin. de renommer ce type d'objet dans la foulée?)
+
 ## Collectes:
 -si une pesée collecte ne correspond à aucune collecte : créer la collecte , première localité, premier type de collecte disponible en base.
 -si une relation à un type de collecte n'est plus valable, la collecte sera liée au premier type de collecte en base
