@@ -4,9 +4,12 @@ ceci est un premier jet un peut candide, évidement à réviser, l'ordre d’ex�
 
 il s’agit ici de mettre en place une 'politique de traitement' de ces entrées dans la base, de cette réflexion émergera un script de nettoyage de la base
 
+## Points de collecte sortie et vente:
+-si point inexistant, créer le point (non visible)
+
 ## Utilisateur:
 -si une relation à un utilisateur n'est plus valable, l'objet sera lié au compte utilisateur de l'admin exécutant le script
-
+-si le droits d’accès d'un utilisateur font allusion à un point inexistant, lui supprimer ce droit 
 ## Localité:
 -si une relation à une localité n'est plus valable, l'objet sera lié à la première localité disponible en base
 
