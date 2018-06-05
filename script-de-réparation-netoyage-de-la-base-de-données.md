@@ -5,37 +5,37 @@ ceci est un premier jet un peut candide, évidement à réviser, l'ordre d’ex�
 il s’agit ici de mettre en place une 'politique de traitement' de ces entrées dans la base, de cette réflexion émergera un script de nettoyage de la base
 
 ## Points de collecte sortie et vente:
--si point inexistant, créer le point (non visible)
+- si point inexistant, créer le point (non visible)
 
 ## Utilisateur:
--si une relation à un utilisateur n'est plus valable, l'objet sera lié au compte utilisateur de l'admin exécutant le script
--si le droits d’accès d'un utilisateur font allusion à un point inexistant, lui supprimer ce droit 
+- si une relation à un utilisateur n'est plus valable, l'objet sera lié au compte utilisateur de l'admin exécutant le script
+- si le droits d’accès d'un utilisateur font allusion à un point inexistant, lui supprimer ce droit
+
 ## Localité:
--si une relation à une localité n'est plus valable, l'objet sera lié à la première localité disponible en base
+- si une relation à une localité n'est plus valable, l'objet sera lié à la première localité disponible en base
 
 ## Types d'objets collectés et évacués:
--si une relation à un type d'objet collecté ou évacué n'est plus valable, créer ce type ?(nom bidon et proposer à l'admin. de renommer ce type d'objet dans la foulée?) 
+- si une relation à un type d'objet collecté ou évacué n'est plus valable, créer ce type ?(nom bidon et proposer à l'admin. de renommer ce type d'objet dans la foulée?) 
 
 ## Moyens de paiement:
 ça serai vraiment dommage, mais tentons de prendre en compte toute les cas de figure envisageables
  
--si une relation à un type d'objet collecté ou évacué n'est plus valable,créer ce type ?(nom bidon et proposer à l'admin. de renommer ce type d'objet dans la foulée?)
+- si une relation à un type d'objet collecté ou évacué n'est plus valable,créer ce type ?(nom bidon et proposer à l'admin. de renommer ce type d'objet dans la foulée?)
 
 ## Collectes:
 
--si une pesée collecte ne correspond à aucune collecte : créer la collecte , première localité, premier type de collecte disponible en base.
--si une relation à un type de collecte n'est plus valable, la collecte sera liée au premier type de collecte en base
+- si une pesée collecte ne correspond à aucune collecte : créer la collecte , première localité, premier type de collecte disponible en base.
+- si une relation à un type de collecte n'est plus valable, la collecte sera liée au premier type de collecte en base
 - Si une collecte n'a pas de pesée collecte on supprime la collecte.
 
 ## Sorties Hors Boutique:
 
--type poubelle inexistant: on créé le type poubelle, nom bidon tare à zéro et propose à l'admin de modifier le type poubelle dans la foulée  
--partenaire inexistant : même punition que le type poubelle
--recycleur inexistant : on créé le recycleur, capable d'enlever TOUT types de déchets possible(?) et on propose à l'admin. d'éditer ce recycleur
--type de sortie (don) inexistant : même punition que le type poubelle
+- type poubelle inexistant: on créé le type poubelle, nom bidon tare à zéro et propose à l'admin de modifier le type poubelle dans la foulée  
+- partenaire inexistant : même punition que le type poubelle
+- recycleur inexistant : on créé le recycleur, capable d'enlever TOUT types de déchets possible(?) et on propose à l'admin. d'éditer ce recycleur
+- type de sortie (don) inexistant : même punition que le type poubelle
 - Si une sortie n'a pas de pesée sortie on supprime la sortie.
 
 ## Ventes
+
 à priori les tables concernant les ventes sont un sujet un peut plus délicat que le reste, ceci étant dit une attention particulière à été donnée des les premiers commit en branche master pour obtenir un listing de caisse propre.Les fonctionnalités 'pesées à la caisse' et grilles d'objets posent quand à elles des problèmes de relations mortes , à développer  
- 
- 
