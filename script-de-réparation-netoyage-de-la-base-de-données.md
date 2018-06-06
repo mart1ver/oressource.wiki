@@ -28,6 +28,22 @@ il s’agit ici de mettre en place une 'politique de traitement' de ces entrées
 - si une relation à un type de collecte n'est plus valable, la collecte sera liée au premier type de collecte en base
 - Si une collecte n'a pas de pesée collecte on supprime la collecte.
 
+```sql
+-- pesee_collectes sans collectes
+  select p.*
+  from pesees_collectes as p
+  left outer join collectes as c
+  on c.id = p.id_collecte
+  where c.id is null;
+ 
+ -- Collectes sans pesee_collectes
+  select c.*
+  from collectes as c
+  left outer join pesees_collectes as p
+  on c.id = p.id_collecte
+  where p.id_collecte is null;
+```
+
 ## Sorties Hors Boutique:
 
 - type poubelle inexistant: on créé le type poubelle, nom bidon tare à zéro et propose à l'admin de modifier le type poubelle dans la foulée  
