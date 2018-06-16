@@ -1,4 +1,4 @@
-Une base contenant 4 ans de données (quelque 80 méga-octets),des erreurs se cachent dans les données (principalement des relations cassées), il s’agit d'un très faible pourcentage consécutif à des bugs (corrigés depuis...)
+Dans base contenant 4 ans de données (quelque 80 méga-octets),des erreurs se cachent dans les données (principalement des relations cassées), il s’agit d'un très faible pourcentage consécutif à des bugs (corrigés depuis...)
 
 ceci est un premier jet un peu candide, évidement à réviser, l'ordre d’exécution de ces taches parait important, sans quoi il se pourrait qu'il ne soit pas efficace à la première itération   
 
