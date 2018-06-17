@@ -24,9 +24,9 @@ il s’agit ici de mettre en place une 'politique de traitement' de ces entrées
 
 ## Collectes:
 
-- si une pesée collecte ne correspond à aucune collecte : créer la collecte , première localité, premier type de collecte disponible en base.
-- si une relation à un type de collecte n'est plus valable, la collecte sera liée au premier type de collecte en base
-- Si une collecte n'a pas de pesée collecte on supprime la collecte.
+- Si une pesée collecte ne correspond à aucune collecte : créer la collecte , première localité, premier type de collecte disponible en base.
+- :-1:  Si une relation à un type de collecte n'est plus valable, la collecte sera liée au premier type de collecte en base (moyen bonne idee actuellement ils sont hors bilan dans ce cas)
+- :heavy_check_mark: Si une collecte n'a pas de pesée collecte on supprime la collecte.
 
 ```sql
 -- pesee_collectes sans collectes
