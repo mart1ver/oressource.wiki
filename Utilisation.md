@@ -1,7 +1,7 @@
 
 
 # La bare de menu
-La barre de menu est un élément toujours visible dans la partie superieure de l'écran permetant de naviguer entre les diverses sections de oressource:
+La barre de menu est l'élément toujours visible dans la partie superieure de l'écran permetant de naviguer entre les diverses sections de oressource:
 
 ![](https://user-images.githubusercontent.com/7695290/91839865-0eea5b00-ec50-11ea-91e3-58b9fffc104d.png)
 
