@@ -7,7 +7,8 @@ La barre de menu est un élément toujours visible dans la partie superieure de 
 
 Justifié à droite:
 
-![](https://user-images.githubusercontent.com/7695290/91840546-237b2300-ec51-11ea-9491-af4dabb7a131.png)   Lien permetant un retour au tableau de bord 
+![](https://user-images.githubusercontent.com/7695290/91840546-237b2300-ec51-11ea-9491-af4dabb7a131.png)   
+Lien permetant un retour au tableau de bord 
 
 Dans la partie centrale:
 
