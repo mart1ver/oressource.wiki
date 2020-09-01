@@ -21,7 +21,7 @@ Ce lien permet d'acceder aux bilans.
 ![](https://user-images.githubusercontent.com/7695290/91842340-288da180-ec54-11ea-85fe-8727067ff061.png)
 Ce menu deroulant permet l'acces aux sections de gestion courante et de configuration de oressource une rubrique à part entiere de ce document décrit ce menu.
 
-![](https://user-images.githubusercontent.com/7695290/91842340-288da180-ec54-11ea-85fe-8727067ff061.png)
+![](https://user-images.githubusercontent.com/7695290/91844174-414b8680-ec57-11ea-8902-8b625ce71b3f.png)
 Par l'intermediaire de ce menu déroulant chaque utilisateur peut changer son mot de passe et se déconnecter de oressource 
 
 
