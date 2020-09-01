@@ -14,6 +14,9 @@ Dans la partie centrale:
 ![](https://user-images.githubusercontent.com/7695290/91840891-b61bc200-ec51-11ea-8c59-6d47d0691488.png)   
 Ces trois menus déroulants pérmetant l'acces aux trois sections principales de oressource, appelées Points de collecte, sorties hors-boutique et points de vente.
 
+![](https://user-images.githubusercontent.com/7695290/91841503-c8e2c680-ec52-11ea-9c3a-f595812dd8eb.png)
+Ce lien permet d'acceder aux bilans.
+
 ![](https://user-images.githubusercontent.com/7695290/91842340-288da180-ec54-11ea-85fe-8727067ff061.png)
 Ce menu deroulant permet l'acces aux sections de gestion courante et de configuration de oressource une rubrique à part entiere de ce document décrit ce menu.
 
@@ -21,8 +24,7 @@ Ce menu deroulant permet l'acces aux sections de gestion courante et de configur
 Par l'intermediaire de ce menu déroulant chaque utilisateur peut changer son mot de passe et se déconnecter de oressource 
 
 
-![](https://user-images.githubusercontent.com/7695290/91841503-c8e2c680-ec52-11ea-9c3a-f595812dd8eb.png)
-Ce lien permet d'acceder aux bilans.
+
 
 
 
