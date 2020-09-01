@@ -1,4 +1,4 @@
-vous trouverez ici un jour une notice d'utilisation...
+
 
 # La bare de menu
 La barre de menu est un élément toujours visible dans la partie superieure de l'écran permetant de naviguer entre les diverses sections de oressource:
