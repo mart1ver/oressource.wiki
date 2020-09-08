@@ -45,3 +45,4 @@ Par l'intermediaire de ce menu déroulant chaque utilisateur peut changer son mo
 # Les bilans
 
 # Le menu Gestion éxpliqué
+![](https://user-images.githubusercontent.com/7695290/92469728-9b0efc00-f1d5-11ea-84fc-7e1d74f87048.png)
